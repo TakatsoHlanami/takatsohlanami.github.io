@@ -1,1 +1,0 @@
-# takatsohlanami.github.io
