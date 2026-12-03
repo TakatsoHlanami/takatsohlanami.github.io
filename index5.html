@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8"/>
+        <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+        <title>
+            Contact | Explore Lesotho
+        </title>
+        <link href="index.css" rel="stylesheet"/>
+    </head>
+    <body>
+        <header>
+      <a class="logo" href="index.html">Explore Lesotho<span>The mountain kingdom</span></a>
+        <nav aria-label="Main navigation">
+         <a aria-current="page" class="active" href="index.html">Home</a>
+         <a href="index2.html">About</a>
+        <a href="index3.html">Services</a>
+        <a href="index4.html">Gallery</a>
+        <a href="index5.html">Contact</a>
+        </nav>
+     <div class="tools">
+       <input class="theme-switch" id="dark-mode" type="checkbox"/>
+         <label class="theme-button" for="dark-mode">
+             <span class="moon">
+               ☾
+                </span>
+             <span class="sun">
+                  ☀
+              </span>
+            <span class="screen-reader">
+                 Toggle dark mode
+         </span>
+        </label>
+          <details class="search">
+              <summary aria-label="Open search">
+            <svg aria-hidden="true" viewbox="zero zero twenty-four twenty-four">
+            <circle cx="10" cy="10" r="6">
+               </circle>
+              <path d="M15 15 L21 21">
+              </path>
+                        </svg>
+                    </summary>
+           <form action="https://www.google.com/search" method="get" target="_blank">
+                        <label for="search-text">
+               Search for places in Lesotho
+                        </label>
+                        <div class="search-row">
+                            <input id="search-text" name="q" placeholder="Lesotho waterfalls" required="" type="search"/>
+                            <button type="submit">
+                                Search
+                            </button>
+                        </div>
+                        <p>
+                            Opens web search in a new tab.
+                        </p>
+                    </form>
+                </details>
+            </div>
+        </header>
+        <main>
+<section class="container text-center section-space">
+    <h1>
+        Contact &amp; Booking
+    </h1>
+    <p class="lead">
+        Contact us for information or send a tourism booking enquiry.
+    </p>
+</section>
+<section class="container section-bottom-space">
+<div class="row form-row">
+    <div class="form-column">
+        <div class="form-card">
+            <h2>
+                Contact Us
+            </h2>
+            <p>
+                Have a question about Lesotho? Tell us how we can help.
+            </p>
+    <form action="/contact" id="contactForm" method="post">
+    <div class="field-group">
+        <label class="form-label" for="contactName">
+            Full Name
+        </label>
+        <input class="form-control" id="contactName" minlength="2" name="contactName" placeholder="Enter your full name" required="" type="text"/>
+    </div>
+    <div class="field-group">
+        <label class="form-label" for="contactEmail">
+            Email Address
+        </label>
+        <input class="form-control" id="contactEmail" name="contactEmail" placeholder="example@email.com" required="" type="email"/>
+    </div>
+    <div class="field-group">
+        <label class="form-label" for="contactPhone">
+            Phone Number
+        </label>
+        <input class="form-control" id="contactPhone" name="contactPhone" placeholder="Enter your phone number" required="" type="tel"/>
+    </div>
+    <div class="field-group">
+        <label class="form-label" for="subject">
+            Subject
+        </label>
+        <select class="form-select" id="subject" name="subject" required="">
+            <option value="">
+                Choose a subject
+            </option>
+            <option value="general">
+                General Enquiry
+            </option>
+            <option value="destination">
+                Destination Information
+            </option>
+            <option value="accommodation">
+                Accommodation
+            </option>
+            <option value="activities">
+                Activities
+            </option>
+        </select>
+    </div>
+    <div class="field-group">
+        <label class="form-label" for="message">
+            Message
+        </label>
+        <textarea class="form-control" id="message" minlength="10" name="message" placeholder="Write your message..." required="" rows="5"></textarea>
+    </div>
+    <button class="btn btn-primary" type="submit">
+        Send Message
+    </button>
+</form>
+</div>
+</div>
+<div class="form-column">
+<div class="form-card">
+<h2>
+Booking Enquiry
+</h2>
+<p>
+Choose a destination and share your travel plans.
+</p>
+<form action="/booking" id="bookingForm" method="post">
+<div class="field-group">
+    <label class="form-label" for="bookingName">
+        Full Name
+    </label>
+    <input class="form-control" id="bookingName" minlength="2" name="bookingName" required="" type="text"/>
+</div>
+<div class="field-group">
+    <label class="form-label" for="bookingEmail">
+        email
+    </label>
+    <input class="form-control" id="bookingEmail" name="bookingEmail" required="" type="email"/>
+</div>
+<div class="field-group">
+    <label class="form-label" for="bookingDestination">
+        Destination
+    </label>
+    <select class="form-select" id="bookingDestination" name="bookingDestination" required="">
+        <option value="">
+            Select destination
+        </option>
+        <option value="maletsunyane">
+            Maletsunyane
+        </option>
+        <option value="katse">
+            Katse Dam
+        </option>
+        <option value="thaba">
+            Thaba Bosiu
+        </option>
+        <option value="tshehlanyane">
+            Ts'ehlanyane
+        </option>
+    </select>
+</div>
+<div class="field-group">
+    <label class="form-label" for="numberOfPeople">
+        Number of People
+    </label>
+    <input class="form-control" id="numberOfPeople" max="20" min="1" name="numberOfPeople" required="" type="number" value="1"/>
+                    </div>
+                    <div class="field-group">
+                        <label class="form-label" for="bookingDate">
+                            Preferred Date
+                        </label>
+                        <input class="form-control" id="bookingDate" name="bookingDate" required="" type="date"/>
+                    </div>
+                    <div class="field-group">
+                        <label class="form-label" for="bookingMessage">
+                            Additional Information
+                        </label>
+                        <textarea class="form-control" id="bookingMessage" name="bookingMessage" placeholder="Tell us anything else we should know." rows="4"></textarea>
+                    </div>
+                    <div class="booking-total">
+                        <h3>
+                            Estimated Cost
+                        </h3>
+                        <p id="bookingTotal">
+                            Select your destination and group size to request a quote.
+                        </p>
+                        <p class="booking-rates">
+                            Rates per person: Maletsunyane M500 · Katse Dam M400 · Thaba Bosiu M300 · Ts’ehlanyane M450.
+                        </p>
+                    </div>
+                    <button class="btn btn-success" type="submit">
+                        Submit Booking Enquiry
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+            </section>
+        </main>
+        <footer>
+          <p>hlanami@copyright</p>
+        </footer>
+    </body>
+</html>

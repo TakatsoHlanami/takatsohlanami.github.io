@@ -1,0 +1,646 @@
+```css
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: darkslategray;
+    background: floralwhite;
+    line-height: 1.7;
+}
+
+header {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+    align-items: center;
+    gap: 22px;
+    padding: 25px 6%;
+    background: darkgreen;
+    color: white;
+    box-shadow: 0 4px 18px #172d2420;
+}
+
+.logo {
+    color: white;
+    text-decoration: none;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.logo span {
+    display: block;
+    color: wheat;
+    font-size: 12px;
+    font-weight: normal;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+}
+
+nav a {
+    padding: 8px 15px;
+    border-radius: 20px;
+    color: white;
+    text-decoration: none;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+nav a:hover,
+nav .active {
+    background: lightgray;
+    color: darkslategray;
+}
+
+.tools {
+    display: flex;
+    align-items: center;
+    justify-self: end;
+    gap: 12px;
+}
+
+.theme-switch,
+.screen-reader {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+}
+
+.theme-button,
+.search summary {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    border: 1px solid #ffffff50;
+    border-radius: 50%;
+    color: white;
+    background: transparent;
+    cursor: pointer;
+}
+
+.theme-button:hover,
+.search summary:hover {
+    background: slategray;
+}
+
+.sun {
+    display: none;
+}
+
+.search summary {
+    list-style: none;
+}
+
+.search summary::-webkit-details-marker {
+    display: none;
+}
+
+.search svg {
+    width: 22px;
+    height: 22px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+}
+
+.search form {
+    position: absolute;
+    top: calc(100% + 10px);
+    right: 6%;
+    width: 360px;
+    max-width: 88vw;
+    padding: 20px;
+    color: darkslategray;
+    background: white;
+    border: 1px solid silver;
+    box-shadow: 0 10px 30px #00000025;
+    z-index: 10;
+}
+
+.search-row {
+    display: flex;
+    gap: 8px;
+}
+
+.search-row input {
+    min-width: 0;
+    margin: 0;
+}
+
+.search-row button {
+    color: white;
+    background: darkgreen;
+    cursor: pointer;
+}
+
+main {
+    width: 88%;
+    max-width: 1200px;
+    margin: 35px auto;
+}
+
+section {
+    padding: 35px;
+    margin-bottom: 30px;
+    border-radius: 22px;
+}
+
+h1,
+h2,
+h3 {
+    line-height: 1.25;
+}
+
+h1 {
+    font-size: 46px;
+    margin: 15px 0;
+}
+
+h2 {
+    font-size: 28px;
+}
+
+h3 {
+    font-size: 21px;
+}
+
+.small {
+    color: sienna;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.hero,
+.story,
+.contact {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    background: honeydew;
+}
+
+.hero > div,
+.story > div,
+.contact > div {
+    flex: 1;
+    min-width: 0;
+}
+
+.hero > img,
+.story > img {
+    width: 48%;
+    height: 380px;
+}
+
+img {
+    display: block;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 16px;
+}
+
+.button {
+    display: inline-block;
+    padding: 12px 22px;
+    margin-top: 10px;
+    color: white;
+    background: darkgreen;
+    border-radius: 24px;
+    text-decoration: none;
+    transition: background-color 0.3s;
+}
+
+.button:hover {
+    background: saddlebrown;
+}
+
+.welcome,
+.facts,
+.booking-total {
+    background: antiquewhite;
+}
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 22px;
+    margin-top: 25px;
+}
+
+.card {
+    flex: 1 1 260px;
+    padding: 20px;
+    background: white;
+    border: 1px solid lightgray;
+    border-radius: 16px;
+    overflow: hidden;
+    transition: background-color 0.3s, box-shadow 0.3s, transform 0.3s;
+}
+
+.card img {
+    height: 210px;
+    transition: transform 0.5s;
+}
+
+.card h2 {
+    font-size: 23px;
+}
+
+.card a {
+    color: darkgreen;
+    font-weight: bold;
+}
+
+.card:hover {
+    background: honeydew;
+    border-color: darkseagreen;
+    box-shadow: 0 10px 24px #243c3315;
+    transform: translateY(-4px);
+}
+
+.card:hover img {
+    transform: scale(1.03);
+}
+
+.invite {
+    text-align: center;
+    background: peachpuff;
+}
+
+.intro {
+    text-align: center;
+    background: antiquewhite;
+}
+
+.services {
+    background: honeydew;
+}
+
+.gallery,
+.contact,
+.container {
+    background: aliceblue;
+}
+
+.contact {
+    align-items: flex-start;
+}
+
+.contact img {
+    height: 250px;
+}
+
+form {
+    flex: 1;
+    min-width: 0;
+    padding: 25px;
+    background: white;
+    border-radius: 16px;
+}
+
+label {
+    display: block;
+    margin-bottom: 6px;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 18px;
+    border: 1px solid silver;
+    border-radius: 8px;
+    background: snow;
+    font: inherit;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: 2px solid darkseagreen;
+}
+
+textarea {
+    min-height: 130px;
+    resize: vertical;
+}
+
+button {
+    padding: 12px 18px;
+    border: none;
+    border-radius: 10px;
+    background: lightgray;
+    color: darkslategray;
+    font: inherit;
+}
+
+.note {
+    padding: 15px;
+    background: antiquewhite;
+    border-radius: 10px;
+    font-size: 14px;
+}
+
+footer {
+    padding: 30px;
+    color: white;
+    background: darkgreen;
+    text-align: center;
+}
+
+footer p {
+    margin: 5px;
+}
+
+.slideshow {
+    position: relative;
+    width: 48%;
+    flex-shrink: 0;
+    overflow: hidden;
+    border-radius: 18px;
+    background: darkgreen;
+}
+
+.slides {
+    display: flex;
+    animation: photo-slide 15s infinite;
+}
+
+.slides img {
+    flex: 0 0 100%;
+    height: 380px;
+    border-radius: 0;
+}
+
+.slide-label {
+    position: absolute;
+    left: 16px;
+    bottom: 16px;
+    padding: 8px 14px;
+    color: white;
+    background: #182c24d9;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+.slideshow:hover .slides,
+.slideshow:focus-within .slides {
+    animation-play-state: paused;
+}
+
+.gallery > .slideshow {
+    width: 100%;
+    margin-bottom: 30px;
+}
+
+.gallery > .slideshow img {
+    height: 420px;
+}
+
+@keyframes photo-slide {
+    0%, 25% { transform: translateX(0); }
+    33%, 58% { transform: translateX(-100%); }
+    66%, 91% { transform: translateX(-200%); }
+    100% { transform: translateX(0); }
+}
+
+.container {
+    padding: 35px;
+}
+
+.text-center {
+    text-align: center;
+}
+
+.row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 28px;
+}
+
+.form-column {
+    flex: 1 1 350px;
+    min-width: 0;
+}
+
+.form-card {
+    padding: 26px;
+    background: white;
+    border: 1px solid lightgray;
+    border-radius: 16px;
+}
+
+.form-card form {
+    padding: 0;
+}
+
+.form-card button {
+    color: white;
+    background: darkgreen;
+    cursor: pointer;
+}
+
+.form-card button:hover,
+.search-row button:hover {
+    background: slategray;
+}
+
+.booking-total {
+    padding: 20px;
+    margin-bottom: 22px;
+    border-radius: 12px;
+}
+
+.booking-total h3 {
+    margin-top: 0;
+}
+
+.booking-rates {
+    font-size: 14px;
+}
+
+.field-group {
+    margin-bottom: 18px;
+}
+
+body:has(#dark-mode:checked) {
+    color: gainsboro;
+    background: #141e1a;
+}
+
+body:has(#dark-mode:checked) header,
+body:has(#dark-mode:checked) footer {
+    background: #10291f;
+}
+
+body:has(#dark-mode:checked) .hero,
+body:has(#dark-mode:checked) .story,
+body:has(#dark-mode:checked) .services {
+    background: #24382b;
+}
+
+body:has(#dark-mode:checked) .welcome,
+body:has(#dark-mode:checked) .facts,
+body:has(#dark-mode:checked) .booking-total,
+body:has(#dark-mode:checked) .note {
+    background: #3a3328;
+}
+
+body:has(#dark-mode:checked) .intro {
+    background: #302f29;
+}
+
+body:has(#dark-mode:checked) .invite {
+    background: #453629;
+}
+
+body:has(#dark-mode:checked) .gallery,
+body:has(#dark-mode:checked) .contact,
+body:has(#dark-mode:checked) .container {
+    background: #243536;
+}
+
+body:has(#dark-mode:checked) .card,
+body:has(#dark-mode:checked) form,
+body:has(#dark-mode:checked) .form-card {
+    color: gainsboro;
+    background: #1c2b24;
+    border-color: #496052;
+}
+
+body:has(#dark-mode:checked) .card:hover {
+    background: #33433a;
+}
+
+body:has(#dark-mode:checked) .small,
+body:has(#dark-mode:checked) .card a {
+    color: wheat;
+}
+
+body:has(#dark-mode:checked) input,
+body:has(#dark-mode:checked) select,
+body:has(#dark-mode:checked) textarea {
+    color: gainsboro;
+    background: #142019;
+    border-color: slategray;
+}
+
+body:has(#dark-mode:checked) input::placeholder,
+body:has(#dark-mode:checked) textarea::placeholder {
+    color: silver;
+}
+
+body:has(#dark-mode:checked) .moon {
+    display: none;
+}
+
+body:has(#dark-mode:checked) .sun {
+    display: inline;
+}
+
+@media (max-width: 1050px) {
+    header {
+        grid-template-columns: minmax(0, 1fr) auto;
+    }
+
+    header nav {
+        grid-column: 1 / -1;
+        grid-row: 2;
+    }
+
+    .tools {
+        grid-column: 2;
+        grid-row: 1;
+    }
+}
+
+@media (max-width: 750px) {
+    header {
+        padding: 20px 5%;
+        text-align: left;
+        gap: 15px;
+    }
+
+    .logo {
+        font-size: 21px;
+    }
+
+    nav a {
+        padding: 8px 10px;
+    }
+
+    main {
+        width: 94%;
+        margin-top: 20px;
+    }
+
+    section {
+        padding: 22px;
+    }
+
+    .hero,
+    .story,
+    .contact {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .hero > img,
+    .story > img,
+    .slideshow {
+        width: 100%;
+    }
+
+    .hero > img,
+    .story > img,
+    .slides img,
+    .gallery > .slideshow img {
+        height: 280px;
+    }
+
+    h1 {
+        font-size: 34px;
+    }
+
+    .card {
+        flex-basis: 100%;
+    }
+
+    .form-column {
+        flex-basis: 100%;
+    }
+
+    .form-card {
+        padding: 20px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .slides {
+        animation: none;
+    }
+
+    .card,
+    .card img,
+    nav a,
+    .button {
+        transition: none;
+    }
+
+    .card:hover,
+    .card:hover img {
+        transform: none;
+    }
+}
+```
